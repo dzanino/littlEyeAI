@@ -1,7 +1,7 @@
-# littlEye AI — forensic histology AI, trained on-device (iPhone, iPad, Mac)
+# littlEye AI: forensic histology AI, trained on-device (iPhone, iPad, Mac)
 
 **littlEye AI** lets forensic pathologists, pathologists and medical students train their own
-Core ML models from H&E slide microphotographs — entirely on the device, with no internet and no
+Core ML models from H&E slide microphotographs, entirely on the device, with no internet and no
 telemetry. Dataset across 27 organs and tissues, colleague review with an audit trail, an
 independent test set with confusion matrix, an atlas of 103 diagnoses with citations, and
 AES-GCM-encrypted `.le3AI` model / `.le3set` dataset sharing. **Free since version 3.0.**
@@ -18,7 +18,7 @@ v zariadení · forensic histology AI on-device, on-device Core ML histology tra
 pathology without cloud, H&E slide classifier.
 
 Author: Ján Šikuta, MD, PhD · admin@forensika.eu. Research and decision-support tool for
-qualified professionals — not a medical device; it does not provide diagnoses.
+qualified professionals, not a medical device; it does not provide diagnoses.
 
 ---
 
