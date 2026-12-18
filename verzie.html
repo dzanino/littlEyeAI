@@ -20,7 +20,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=20261218">
 <script>(function(){try{var h=document.documentElement,q=(location.search.match(/[?&]lang=(sk|en|de)\b/)||[])[1],s=localStorage.getItem('littleye-lang'),n=(navigator.language||'en').toLowerCase(),l=q||s||(n.indexOf('sk')===0?'sk':n.indexOf('de')===0?'de':'en');h.setAttribute('data-lang',l);h.setAttribute('lang',l);}catch(e){}})();</script>
 <link rel="stylesheet" href="glam.css?v=20261017">
 <link rel="me" href="https://orcid.org/0000-0002-4690-0317">
@@ -65,12 +65,12 @@
       <h2 class="de">Version 4.1.4 <span class="muted mala">Dezember 2026</span></h2>
       <div class="karta">
         <ul>
-          <li class="sk">Presnejšie vyhodnotenie snímky: výsledky celého poľa a menších výrezov sa zlučujú vyváženejšie, ložiskové nálezy (napríklad fibróza myokardu) sa nestrácajú za zdravým okolím.</li>
+          <li class="sk">Presnejšie vyhodnotenie snímky: výsledky celého poľa a menších výrezov sa zlučujú vyváženejšie, ložiskové nálezy (napríklad fibróza myokardu) sa už nestrácajú v zdravom okolí.</li>
           <li class="en">More accurate image evaluation: results from the whole field and smaller crops are combined in a more balanced way, and focal findings (for example myocardial fibrosis) are no longer lost behind healthy surroundings.</li>
           <li class="de">Genauere Bildauswertung: Die Ergebnisse des ganzen Bildfelds und kleinerer Ausschnitte werden ausgewogener zusammengeführt, herdförmige Befunde (zum Beispiel eine Myokardfibrose) gehen neben gesundem Umgebungsgewebe nicht mehr unter.</li>
-          <li class="sk">Istota modelu zodpovedá spoľahlivosti výsledku, neistý výsledok je označený ako orientačný.</li>
-          <li class="en">Model confidence reflects how reliable the result is; an uncertain result is marked as indicative.</li>
-          <li class="de">Die Konfidenz des Modells entspricht der Zuverlässigkeit des Ergebnisses; ein unsicheres Ergebnis wird als orientierend gekennzeichnet.</li>
+          <li class="sk">Istota modelu lepšie zodpovedá skutočnej spoľahlivosti výsledku; neistý výsledok je označený ako orientačný.</li>
+          <li class="en">Model confidence better reflects how reliable the result really is; an uncertain result is marked as indicative.</li>
+          <li class="de">Die Konfidenz des Modells spiegelt die tatsächliche Zuverlässigkeit des Ergebnisses besser wider; ein unsicheres Ergebnis wird als orientierend gekennzeichnet.</li>
           <li class="sk">Rozpoznanie tkaniva menej často vynechá správny model orgánu.</li>
           <li class="en">Tissue recognition skips the correct organ model less often.</li>
           <li class="de">Die Gewebeerkennung übergeht das richtige Organmodell seltener.</li>
@@ -80,7 +80,7 @@
           <li class="sk">Atlas po anglicky v britskom pravopise, hľadanie nájde aj americký tvar.</li>
           <li class="en">The English atlas uses British spelling; search also finds the American form.</li>
           <li class="de">Der englische Atlas verwendet die britische Schreibweise; die Suche findet auch die amerikanische Form.</li>
-          <li class="sk">Na Macu je v ponuke Pomocník aj nemecký návod, na iPade sa lepšie číta prepínač Len nehodnotené.</li>
+          <li class="sk">Na Macu je v menu Pomocník aj nemecký návod, na iPade sa lepšie číta prepínač Len nehodnotené.</li>
           <li class="en">On the Mac the Help menu also has the German guide; on the iPad the Unreviewed only switch is easier to read.</li>
           <li class="de">Auf dem Mac enthält das Menü Help auch die deutsche Anleitung; auf dem iPad ist der Schalter Unreviewed only besser lesbar.</li>
           <li class="sk">Manuál má novú kapitolu Vlastný model krok za krokom.</li>
@@ -99,9 +99,9 @@
           <li class="sk">Dataset na iPade už nezamŕza.</li>
           <li class="en">The Dataset section on the iPad no longer freezes.</li>
           <li class="de">Der Bereich Dataset friert auf dem iPad nicht mehr ein.</li>
-          <li class="sk">V Atlase, Zdrojoch a ďalších zoznamoch sa úvodný text posúva spolu so zoznamom a neprekrýva sa s ním.</li>
+          <li class="sk">V Atlase, Zdrojoch a ďalších zoznamoch sa úvodný text posúva spolu so zoznamom a už ho neprekrýva.</li>
           <li class="en">In the Atlas, References and other lists the introductory text scrolls with the list and no longer overlaps it.</li>
-          <li class="de">In Atlas, References und anderen Listen scrollt der Einleitungstext mit der Liste mit und überdeckt sie nicht mehr.</li>
+          <li class="de">Im Atlas, in References und anderen Listen scrollt der Einleitungstext mit der Liste mit und überdeckt sie nicht mehr.</li>
           <li class="sk">Jednotnejšie texty v celej aplikácii.</li>
           <li class="en">More consistent wording throughout the app.</li>
           <li class="de">Einheitlichere Texte in der gesamten App.</li>
@@ -147,15 +147,15 @@
       <h2 class="de">Version 4.1 <span class="muted mala">November 2026</span></h2>
       <div class="karta">
         <ul>
-          <li class="sk"><b>Zdieľanie datasetu s prepínačmi.</b> Pred exportom .le3set zvolíte, či pôjdu sklíčka prípadov, poznámky a mená hodnotiteľov. Vypnuté mená nahradia stále pseudonymy.</li>
+          <li class="sk"><b>Zdieľanie datasetu s prepínačmi.</b> Pred exportom .le3set zvolíte, či pôjdu sklíčka prípadov, poznámky a mená hodnotiteľov. Ak mená vypnete, nahradia ich nemenné pseudonymy.</li>
           <li class="en"><b>Dataset sharing with switches.</b> Before a .le3set export you choose whether case slides, notes and reviewer names go in. With names off, stable pseudonyms replace them.</li>
-          <li class="de"><b>Teilen des Datensatzes mit Schaltern.</b> Vor einem .le3set-Export wählen Sie, ob Objektträger der Fälle, Notizen und Namen der Beurteiler mitgegeben werden. Sind die Namen ausgeschaltet, werden sie durch feste Pseudonyme ersetzt.</li>
+          <li class="de"><b>Teilen des Datensatzes mit Schaltern.</b> Vor einem .le3set-Export wählen Sie, ob Präparatbilder der Fälle, Notizen und Namen der Beurteiler enthalten sind. Sind die Namen ausgeschaltet, werden sie durch feste Pseudonyme ersetzt.</li>
           <li class="sk"><b>Denník a vyhľadávanie.</b> Zápis v Denníku meraní otvorí pôvodnú snímku. ⌘F zaostrí hľadanie v Datasete, Atlase a Zdrojoch.</li>
           <li class="en"><b>Log and search.</b> An entry in the Measurement log opens its original image. ⌘F focuses search in Dataset, Atlas and References.</li>
           <li class="de"><b>Messprotokoll und Suche.</b> Ein Eintrag im Measurement log öffnet sein Originalbild. ⌘F setzt den Fokus auf die Suche in Dataset, Atlas und References.</li>
-          <li class="sk"><b>Prístupnosť a vzhľad.</b> Lepší VoiceOver v Kvantifikácii a dezmíne, kontrast v tmavom režime, veľké písmo a spoľahlivejšie pretiahnutie súborov.</li>
-          <li class="en"><b>Accessibility and appearance.</b> Better VoiceOver in Quantification and desmin, dark mode contrast, large text and more reliable drag and drop.</li>
-          <li class="de"><b>Barrierefreiheit und Darstellung.</b> Besseres VoiceOver in Quantification und Desmin IHC, Kontrast im Dunkelmodus, große Schrift und zuverlässigeres Ziehen und Ablegen von Dateien.</li>
+          <li class="sk"><b>Prístupnosť a vzhľad.</b> Lepší VoiceOver v Kvantifikácii a IHC dezmín, kontrast v tmavom režime, veľké písmo a spoľahlivejšie pretiahnutie súborov.</li>
+          <li class="en"><b>Accessibility and appearance.</b> Better VoiceOver in Quantification and Desmin IHC, dark mode contrast, large text and more reliable drag and drop.</li>
+          <li class="de"><b>Barrierefreiheit und Darstellung.</b> Bessere VoiceOver-Unterstützung in Quantification und Desmin IHC, Kontrast im Dunkelmodus, große Schrift und zuverlässigeres Ziehen und Ablegen von Dateien.</li>
         </ul>
       </div>
     </section>
@@ -192,9 +192,9 @@
     </section>
 
     <section id="v33">
-      <h2 class="sk">Verzia 3.3 a 3.4</h2>
-      <h2 class="en">Version 3.3 and 3.4</h2>
-      <h2 class="de">Version 3.3 und 3.4</h2>
+      <h2 class="sk">Verzie 3.3 a 3.4</h2>
+      <h2 class="en">Versions 3.3 and 3.4</h2>
+      <h2 class="de">Versionen 3.3 und 3.4</h2>
       <div class="karta">
         <ul>
           <li class="sk">Nástroje pre štúdiu a publikáciu: automatický prah (Otsu), rozloženie po poliach, bodové sčítanie, vektory farbív (Macenko), kontrola kvality snímky, analýza citlivosti, ICC a Bland–Altman, odsek do metodiky.</li>
@@ -205,10 +205,10 @@
     </section>
 
     <p class="muted sk">Súbory .le3AI a .le3set zo starších verzií 3.x otvoríte aj v najnovšej verzii.</p>
-    <p class="muted en">Files .le3AI and .le3set from older 3.x versions open in the latest version too.</p>
-    <p class="muted de">.le3AI- und .le3set-Dateien aus älteren Versionen 3.x lassen sich auch in der neuesten Version öffnen.</p>
-    <p class="muted sk mt-10">Ďakujeme všetkým, ktorí nám píšu postrehy z praxe, mnohé zmeny vznikli práve z nich. Chyba alebo nápad: <a href="mailto:admin@forensika.eu?subject=littlEye%20AI">admin@forensika.eu</a></p>
-    <p class="muted en mt-10">Thank you to everyone who sends us observations from practice, many of the changes came from them. A bug or an idea: <a href="mailto:admin@forensika.eu?subject=littlEye%20AI">admin@forensika.eu</a></p>
+    <p class="muted en">.le3AI and .le3set files from older 3.x versions also open in the latest version.</p>
+    <p class="muted de">.le3AI- und .le3set-Dateien aus älteren 3.x-Versionen lassen sich auch in der neuesten Version öffnen.</p>
+    <p class="muted sk mt-10">Ďakujeme všetkým, ktorí nám píšu postrehy z praxe; mnohé zmeny vznikli práve z nich. Chyba alebo nápad: <a href="mailto:admin@forensika.eu?subject=littlEye%20AI">admin@forensika.eu</a></p>
+    <p class="muted en mt-10">Thank you to everyone who sends us observations from practice; many of the changes came from them. A bug or an idea: <a href="mailto:admin@forensika.eu?subject=littlEye%20AI">admin@forensika.eu</a></p>
     <p class="muted de mt-10">Danke an alle, die uns Beobachtungen aus der Praxis schicken, viele Änderungen sind daraus entstanden. Ein Fehler oder eine Idee: <a href="mailto:admin@forensika.eu?subject=littlEye%20AI">admin@forensika.eu</a></p>
 
   </div>
@@ -219,8 +219,8 @@
     <div class="brand">Forens<span class="g">ika</span></div>
     <div class="slogan"><span class="sk">Objasňujeme · Spájame · Posúvame</span><span class="en">Clarify · Connect · Advance</span><span class="de">Aufklären · Verbinden · Voranbringen</span></div>
     <p class="povod sk">Kód a vývoj: MUDr. Ján Šikuta, PhD., súdny lekár. Kolegovia z viacerých pracovísk prisľúbili pomoc, oficiálna spolupráca inštitúcií zatiaľ nie je. Dáta a kalibrácia zatiaľ z jedného pracoviska, preto hľadáme validáciu inde.</p>
-    <p class="povod en">Code and development: Ján Šikuta, MD, PhD, forensic physician. Colleagues from several departments have promised help; there is no formal institutional partnership so far. Data and calibration so far from a single department, which is why we are looking for validation elsewhere.</p>
-    <p class="povod de">Code und Entwicklung: MUDr. Ján Šikuta, PhD., Rechtsmediziner. Kollegen aus mehreren Einrichtungen haben Hilfe zugesagt; eine formelle Zusammenarbeit von Institutionen besteht bisher nicht. Daten und Kalibrierung stammen bisher aus einer einzigen Einrichtung, deshalb suchen wir eine Validierung an anderen Orten.</p>
+    <p class="povod en">Code and development: MUDr. Ján Šikuta, PhD, specialist in forensic medicine. Colleagues from several departments have promised help; there is no formal institutional partnership so far. Data and calibration so far from a single department, which is why we are looking for validation elsewhere.</p>
+    <p class="povod de">Code und Entwicklung: MUDr. Ján Šikuta, PhD., Rechtsmediziner. Kollegen aus mehreren Einrichtungen haben Hilfe zugesagt; eine formelle institutionelle Partnerschaft besteht bisher nicht. Daten und Kalibrierung stammen bisher aus einer einzigen Einrichtung, deshalb suchen wir eine Validierung an anderen Standorten.</p>
     <nav aria-label="Päta">
       <a href="https://forensika.eu/">forensika.eu</a>
       <a href="index.html"><span class="sk">Domov</span><span class="en">Home</span><span class="de">Startseite</span></a>
@@ -229,11 +229,11 @@
       <a href="privacy.html"><span class="sk">Ochrana súkromia</span><span class="en">Privacy</span><span class="de">Datenschutz</span></a>
       <a href="verzie.html"><span class="sk">Verzie</span><span class="en">Versions</span><span class="de">Versionen</span></a>
     </nav>
-    <div class="copy"><span data-fz>©</span> 2026 <span class="sk">MUDr. Ján Šikuta, PhD. · <a href="https://orcid.org/0000-0002-4690-0317" rel="me noopener" target="_blank">ORCID</a></span><span class="en">Ján Šikuta, MD, PhD · <a href="https://orcid.org/0000-0002-4690-0317" rel="me noopener" target="_blank">ORCID</a></span><span class="de">MUDr. Ján Šikuta, PhD. · <a href="https://orcid.org/0000-0002-4690-0317" rel="me noopener" target="_blank">ORCID</a></span> · <a href="mailto:admin@forensika.eu">admin@forensika.eu</a></div>
+    <div class="copy"><span data-fz>©</span> 2026 <span class="sk">MUDr. Ján Šikuta, PhD. · <a href="https://orcid.org/0000-0002-4690-0317" rel="me noopener" target="_blank">ORCID</a></span><span class="en">MUDr. Ján Šikuta, PhD · <a href="https://orcid.org/0000-0002-4690-0317" rel="me noopener" target="_blank">ORCID</a></span><span class="de">MUDr. Ján Šikuta, PhD. · <a href="https://orcid.org/0000-0002-4690-0317" rel="me noopener" target="_blank">ORCID</a></span> · <a href="mailto:admin@forensika.eu">admin@forensika.eu</a></div>
   </div>
 </footer>
 
-<script src="lang.js"></script>
-<script src="site.js"></script>
+<script src="lang.js?v=20261218"></script>
+<script src="site.js?v=20261218"></script>
 </body>
 </html>
