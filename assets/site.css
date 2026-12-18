@@ -122,9 +122,10 @@ th { font-weight: 650; }
 .skip { position: absolute; left: -9999px; top: 8px; background: var(--karta); color: var(--text); padding: 8px 12px; border-radius: 8px; z-index: 100; }
 .skip:focus { left: 8px; }
 
-/* Jazyk: html[data-lang] riadi, ktorý z dvoch jazykov je viditeľný (lang.js) */
-html[data-lang="sk"] .en { display: none !important; }
-html[data-lang="en"] .sk { display: none !important; }
+/* Jazyk: html[data-lang] riadi, ktorý z troch jazykov je viditeľný (lang.js) */
+html[data-lang="sk"] .en, html[data-lang="sk"] .de { display: none !important; }
+html[data-lang="en"] .sk, html[data-lang="en"] .de { display: none !important; }
+html[data-lang="de"] .sk, html[data-lang="de"] .en { display: none !important; }
 
 /* ---------- šírky ---------- */
 .wrap { max-width: var(--sirka-stlpec); margin: 0 auto; padding: 0 var(--okraj); }

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="sk" data-lang="sk" data-title-sk="littlEye AI: Podpora" data-title-en="littlEye AI: Support">
+<html lang="sk" data-lang="sk" data-title-sk="littlEye AI: Podpora" data-title-en="littlEye AI: Support" data-title-de="littlEye AI: Support">
 <head>
-<meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ASbIsmSw09z8dGQgEzzn+WJEQYaIvDvIPM+lk5Gh8Gs='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self'; connect-src 'self' https://forensika.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-39iJZ+iZHsowwgHaQZHNb5yfb4gPYHqcyH2WLE90GBg='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self'; connect-src 'self' https://forensika.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>littlEye AI: Podpora</title>
 <meta name="description" content="Podpora littlEye AI: kde čo nájdete v aplikácii, časté otázky, návrh validačnej štúdie, návody a kontakt.">
@@ -21,12 +21,12 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/site.css">
-<script>(function(){try{var h=document.documentElement,q=(location.search.match(/[?&]lang=(sk|en)\b/)||[])[1],s=localStorage.getItem('littleye-lang'),l=q||s||((navigator.language||'en').toLowerCase().indexOf('sk')===0?'sk':'en');h.setAttribute('data-lang',l);h.setAttribute('lang',l);}catch(e){}})();</script>
+<script>(function(){try{var h=document.documentElement,q=(location.search.match(/[?&]lang=(sk|en|de)\b/)||[])[1],s=localStorage.getItem('littleye-lang'),n=(navigator.language||'en').toLowerCase(),l=q||s||(n.indexOf('sk')===0?'sk':n.indexOf('de')===0?'de':'en');h.setAttribute('data-lang',l);h.setAttribute('lang',l);}catch(e){}})();</script>
 <link rel="stylesheet" href="glam.css?v=20261017">
 <link rel="me" href="https://orcid.org/0000-0002-4690-0317">
 </head>
 <body>
-<a class="skip" href="#obsah"><span class="sk">Preskočiť na obsah</span><span class="en">Skip to content</span></a>
+<a class="skip" href="#obsah"><span class="sk">Preskočiť na obsah</span><span class="en">Skip to content</span><span class="de">Zum Inhalt springen</span></a>
 <svg width="0" height="0" class="sprite" aria-hidden="true">
   <symbol id="i-pdf" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></symbol>
   <symbol id="i-html" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 12h8"/><path d="M8 8h8"/><path d="M8 16h5"/></symbol>
@@ -37,20 +37,21 @@
   <div class="wrap">
     <div class="topbar">
       <nav class="hnav" aria-label="Stránky">
-        <a href="index.html"><span class="sk">Domov</span><span class="en">Home</span></a>
-        <a href="navod/"><span class="sk">Návod</span><span class="en">Guide</span></a>
-        <a href="support.html" aria-current="page"><span class="sk">Podpora</span><span class="en">Support</span></a>
-        <a href="privacy.html"><span class="sk">Súkromie</span><span class="en">Privacy</span></a>
+        <a href="index.html"><span class="sk">Domov</span><span class="en">Home</span><span class="de">Startseite</span></a>
+        <a href="navod/"><span class="sk">Návod</span><span class="en">Guide</span><span class="de">Anleitung</span></a>
+        <a href="support.html" aria-current="page"><span class="sk">Podpora</span><span class="en">Support</span><span class="de">Support</span></a>
+        <a href="privacy.html"><span class="sk">Súkromie</span><span class="en">Privacy</span><span class="de">Datenschutz</span></a>
       </nav>
       <div class="langbar" role="group" aria-label="Language">
         <button type="button" data-set="sk" aria-pressed="true">Slovenčina</button>
         <button type="button" data-set="en" aria-pressed="false">English</button>
+        <button type="button" data-set="de" aria-pressed="false">Deutsch</button>
       </div>
     </div>
     <div class="hero-telo">
       <a href="index.html"><img class="logo" src="assets/icon-192.png" width="64" height="64" alt="littlEye AI"></a>
       <h1>littlEye AI</h1>
-      <p class="pod sk">Podpora</p><p class="pod en">Support</p>
+      <p class="pod sk">Podpora</p><p class="pod en">Support</p><p class="pod de">Support</p>
     </div>
   </div>
 </header>
@@ -61,16 +62,18 @@
     <section id="o-aplikacii">
       <h2 class="sk">O aplikácii</h2>
       <h2 class="en">About the app</h2>
+      <h2 class="de">Über die App</h2>
       <div class="karta">
         <p class="sk">littlEye AI je aplikácia pre súdnych lekárov, patológov a študentov medicíny: tréning a vyhodnocovanie AI modelov z mikrofotografií HE preparátov, dataset 27 orgánov s hodnotením kolegami, prípady so súhrnmi, atlas 102 diagnóz, edukačný modul, kvantifikácia obrazu a IHC dezmín s nástrojmi pre štúdiu. Všetko beží výhradne vo vašom zariadení. Aplikácia je zadarmo.</p>
         <p class="en">littlEye AI is an app for forensic physicians, pathologists and medical students: training and evaluating AI models from H&amp;E slide microphotographs, a 27-organ dataset with colleague review, cases with summaries, an atlas of 102 diagnoses, an education module, image quantification and desmin IHC with study tools. Everything runs entirely on your device. The app is free.</p>
-        <h3 class="sk">Podporované zariadenia</h3><h3 class="en">Supported devices</h3>
+        <p class="de">littlEye AI ist eine App für Rechtsmediziner, Pathologen und Medizinstudierende: Training und Auswertung von KI-Modellen aus Mikrofotografien von HE-Präparaten, ein Datensatz mit 27 Organen und Beurteilung durch Kollegen, Fälle mit Zusammenfassungen, ein Atlas mit 102 Diagnosen, ein Lehrmodul, Bildquantifizierung und Desmin-IHC mit Werkzeugen für Studien. Alles läuft ausschließlich auf Ihrem Gerät. Die App ist kostenlos.</p>
+        <h3 class="sk">Podporované zariadenia</h3><h3 class="en">Supported devices</h3><h3 class="de">Unterstützte Geräte</h3>
         <div class="tab">
           <table>
-            <tr><th class="sk">Zariadenie</th><th class="en">Device</th><th class="sk">Minimálny systém</th><th class="en">Minimum system</th></tr>
+            <tr><th class="sk">Zariadenie</th><th class="en">Device</th><th class="de">Gerät</th><th class="sk">Minimálny systém</th><th class="en">Minimum system</th><th class="de">Mindestens erforderliches System</th></tr>
             <tr><td>iPhone</td><td>iOS 17</td></tr>
-            <tr><td>iPad</td><td><span class="sk">iPadOS 17 (tréning je najrýchlejší na modeloch s čipom M)</span><span class="en">iPadOS 17 (training is fastest on M-chip models)</span></td></tr>
-            <tr><td>Mac</td><td><span class="sk">macOS 14 (Apple Silicon odporúčané)</span><span class="en">macOS 14 (Apple Silicon recommended)</span></td></tr>
+            <tr><td>iPad</td><td><span class="sk">iPadOS 17 (tréning je najrýchlejší na modeloch s čipom M)</span><span class="en">iPadOS 17 (training is fastest on M-chip models)</span><span class="de">iPadOS 17 (am schnellsten trainieren Modelle mit M-Chip)</span></td></tr>
+            <tr><td>Mac</td><td><span class="sk">macOS 14 (Apple Silicon odporúčané)</span><span class="en">macOS 14 (Apple Silicon recommended)</span><span class="de">macOS 14 (Apple Silicon empfohlen)</span></td></tr>
           </table>
         </div>
       </div>
@@ -79,35 +82,39 @@
     <section id="kde">
       <h2 class="sk">Kde čo nájdem</h2>
       <h2 class="en">Where to find things</h2>
+      <h2 class="de">Wo finde ich was</h2>
       <div class="karta">
         <p class="muted mala sk">Bočný panel (15 riadkov na Macu, na iPade navyše Nastavenia), menu Prejsť a záložka Viac na iPhone majú rovnaké poradie.</p>
         <p class="muted mala en">The sidebar (15 rows on the Mac, plus Settings on the iPad), the Go menu and the More tab on the iPhone share the same order.</p>
+        <p class="muted mala de">Die Seitenleiste (15 Zeilen auf dem Mac, auf dem iPad zusätzlich Settings), das Menü Go und der Tab More auf dem iPhone haben dieselbe Reihenfolge.</p>
         <ul class="kde mt-10">
-          <li><b class="sk">Prehľad</b><b class="en">Overview</b><span class="sk">: ďalší krok, štatistiky, dataset po orgánoch</span><span class="en">: next step, statistics, dataset by organ</span> <kbd>⌘1</kbd></li>
-          <li><b class="sk">Vyhodnotiť snímku</b><b class="en">Evaluate image</b><span class="sk">: prvotná diagnóza (návrh), návrh nálezu</span><span class="en">: preliminary diagnosis (proposal), report draft</span> <kbd>⌘3</kbd></li>
-          <li><b>Dataset</b><span class="sk">: 27 orgánov, import snímok, export .le3set</span><span class="en">: 27 organs, image import, .le3set export</span> <kbd>⇧⌘A</kbd></li>
-          <li><b class="sk">Prípady</b><b class="en">Cases</b><span class="sk">: sklíčka k prípadu, súhrn</span><span class="en">: slides per case, summary</span> <kbd>⌘2</kbd></li>
-          <li><b class="sk">Hodnotenie</b><b class="en">Review</b><span class="sk">: hlasovanie kolegov, klávesy 1–9</span><span class="en">: colleague voting, keys 1–9</span> <kbd>⇧⌘H</kbd></li>
-          <li><b class="sk">Tréning</b><b class="en">Training</b><span class="sk">: triedy, profil, výsledok s maticou</span><span class="en">: classes, profile, result with matrix</span> <kbd>⌘4</kbd></li>
-          <li><b class="sk">Modely</b><b class="en">Models</b><span class="sk">: detail, export .le3AI, externý Core ML</span><span class="en">: detail, .le3AI export, external Core ML</span> <kbd>⌘5</kbd></li>
-          <li><b class="sk">Kvantifikácia</b><b class="en">Quantification</b><span class="sk">: recepty, polia, body, citlivosť</span><span class="en">: recipes, fields, points, sensitivity</span> <kbd>⇧⌘Q</kbd></li>
-          <li><b class="sk">IHC dezmín</b><b class="en">Desmin IHC</b><span class="sk">: dvojica DAB + HE, Index 2, miesta odberu</span><span class="en">: DAB + H&amp;E pair, Index 2, sampling sites</span> <kbd>⇧⌘D</kbd></li>
-          <li><b class="sk">Denník meraní</b><b class="en">Measurement log</b><span class="sk">: zápisy, šarže, ICC, CSV</span><span class="en">: entries, batches, ICC, CSV</span> <kbd>⇧⌘L</kbd></li>
-          <li><b>Atlas</b><span class="sk">: 102 diagnóz, hľadanie, filter sústavy</span><span class="en">: 102 diagnoses, search, system filter</span> <kbd>⌘6</kbd></li>
-          <li><b class="sk">Edukácia</b><b class="en">Education</b><span class="sk">: farbenia, IHC, bunky, pigmenty</span><span class="en">: stains, IHC, cells, pigments</span> <kbd>⌘7</kbd></li>
-          <li><b class="sk">Metodika</b><b class="en">Methodology</b><span class="sk">: tréning modelu · snímanie a hardvér</span><span class="en">: training a model · capture and hardware</span> <kbd>⌘8</kbd></li>
-          <li><b class="sk">Zdroje</b><b class="en">References</b><span class="sk">: úplný zoznam citácií</span><span class="en">: the full list of citations</span> <kbd>⌘9</kbd></li>
-          <li><b class="sk">Info</b><b class="en">About</b><span class="sk">: manifest, spolupráca, podpora, pôvod dát</span><span class="en">: manifest, collaboration, support, data provenance</span> <kbd>⌘0</kbd></li>
-          <li><b class="sk">Nastavenia</b><b class="en">Settings</b><span class="sk">: meno hodnotiteľa, jazyk, ikona, pripomienky, záloha; na Macu</span><span class="en">: reviewer name, language, icon, reminders, backup; on the Mac</span> <kbd>⌘,</kbd><span class="sk">, na iPade riadok panela, na iPhone vo Viac</span><span class="en">, on the iPad a sidebar row, on the iPhone under More</span></li>
+          <li><b class="sk">Prehľad</b><b class="en">Overview</b><b class="de">Overview (Übersicht)</b><span class="sk">: ďalší krok, štatistiky, dataset po orgánoch</span><span class="en">: next step, statistics, dataset by organ</span><span class="de">: Next step (nächster Schritt), Statistiken, Datensatz nach Organen</span> <kbd>⌘1</kbd></li>
+          <li><b class="sk">Vyhodnotiť snímku</b><b class="en">Evaluate image</b><b class="de">Evaluate image (Bild auswerten)</b><span class="sk">: prvotná diagnóza (návrh), návrh nálezu</span><span class="en">: preliminary diagnosis (proposal), report draft</span><span class="de">: vorläufige Diagnose (Vorschlag), Befundentwurf</span> <kbd>⌘3</kbd></li>
+          <li><b>Dataset</b><span class="sk">: 27 orgánov, import snímok, export .le3set</span><span class="en">: 27 organs, image import, .le3set export</span><span class="de">: 27 Organe, Bildimport, Export als .le3set</span> <kbd>⇧⌘A</kbd></li>
+          <li><b class="sk">Prípady</b><b class="en">Cases</b><b class="de">Cases (Fälle)</b><span class="sk">: sklíčka k prípadu, súhrn</span><span class="en">: slides per case, summary</span><span class="de">: Objektträger pro Fall, Zusammenfassung</span> <kbd>⌘2</kbd></li>
+          <li><b class="sk">Hodnotenie</b><b class="en">Review</b><b class="de">Review (Beurteilung)</b><span class="sk">: hlasovanie kolegov, klávesy 1–9</span><span class="en">: colleague voting, keys 1–9</span><span class="de">: Abstimmung der Kollegen, Tasten 1–9</span> <kbd>⇧⌘H</kbd></li>
+          <li><b class="sk">Tréning</b><b class="en">Training</b><b class="de">Training</b><span class="sk">: triedy, profil, výsledok s maticou</span><span class="en">: classes, profile, result with matrix</span><span class="de">: Klassen, Profil, Ergebnis mit Matrix</span> <kbd>⌘4</kbd></li>
+          <li><b class="sk">Modely</b><b class="en">Models</b><b class="de">Models (Modelle)</b><span class="sk">: detail, export .le3AI, externý Core ML</span><span class="en">: detail, .le3AI export, external Core ML</span><span class="de">: Detail, Export als .le3AI, externes Core-ML-Modell</span> <kbd>⌘5</kbd></li>
+          <li><b class="sk">Kvantifikácia</b><b class="en">Quantification</b><b class="de">Quantification (Quantifizierung)</b><span class="sk">: recepty, polia, body, citlivosť</span><span class="en">: recipes, fields, points, sensitivity</span><span class="de">: Rezepte, Felder, Punkte, Sensitivität</span> <kbd>⇧⌘Q</kbd></li>
+          <li><b class="sk">IHC dezmín</b><b class="en">Desmin IHC</b><b class="de">Desmin IHC</b><span class="sk">: dvojica DAB + HE, Index 2, miesta odberu</span><span class="en">: DAB + H&amp;E pair, Index 2, sampling sites</span><span class="de">: Bildpaar DAB + HE, Index 2, Entnahmestellen</span> <kbd>⇧⌘D</kbd></li>
+          <li><b class="sk">Denník meraní</b><b class="en">Measurement log</b><b class="de">Measurement log (Messprotokoll)</b><span class="sk">: zápisy, šarže, ICC, CSV</span><span class="en">: entries, batches, ICC, CSV</span><span class="de">: Einträge, Chargen, ICC, CSV</span> <kbd>⇧⌘L</kbd></li>
+          <li><b>Atlas</b><span class="sk">: 102 diagnóz, hľadanie, filter sústavy</span><span class="en">: 102 diagnoses, search, system filter</span><span class="de">: 102 Diagnosen, Suche, Filter nach Organsystem</span> <kbd>⌘6</kbd></li>
+          <li><b class="sk">Edukácia</b><b class="en">Education</b><b class="de">Education (Lehrmodul)</b><span class="sk">: farbenia, IHC, bunky, pigmenty</span><span class="en">: stains, IHC, cells, pigments</span><span class="de">: Färbungen, IHC, Zellen, Pigmente</span> <kbd>⌘7</kbd></li>
+          <li><b class="sk">Metodika</b><b class="en">Methodology</b><b class="de">Methodology (Methodik)</b><span class="sk">: tréning modelu · snímanie a hardvér</span><span class="en">: training a model · capture and hardware</span><span class="de">: Training a model · Capture and hardware</span> <kbd>⌘8</kbd></li>
+          <li><b class="sk">Zdroje</b><b class="en">References</b><b class="de">References (Literatur)</b><span class="sk">: úplný zoznam citácií</span><span class="en">: the full list of citations</span><span class="de">: vollständiges Literaturverzeichnis</span> <kbd>⌘9</kbd></li>
+          <li><b class="sk">Info</b><b class="en">About</b><b class="de">About (Über die App)</b><span class="sk">: manifest, spolupráca, podpora, pôvod dát</span><span class="en">: manifest, collaboration, support, data provenance</span><span class="de">: Manifest, Zusammenarbeit, Unterstützung, Datenherkunft</span> <kbd>⌘0</kbd></li>
+          <li><b class="sk">Nastavenia</b><b class="en">Settings</b><b class="de">Settings (Einstellungen)</b><span class="sk">: meno hodnotiteľa, jazyk, ikona, pripomienky, záloha; na Macu</span><span class="en">: reviewer name, language, icon, reminders, backup; on the Mac</span><span class="de">: Name des Beurteilers, Sprache, Symbol, Erinnerungen, Sicherung; auf dem Mac</span> <kbd>⌘,</kbd><span class="sk">, na iPade riadok panela, na iPhone vo Viac</span><span class="en">, on the iPad a sidebar row, on the iPhone under More</span><span class="de">, auf dem iPad eine Zeile der Seitenleiste, auf dem iPhone unter More</span></li>
         </ul>
         <p class="muted mala sk mt-12">iPhone: záložky Prehľad · Vyhodnotiť · Dataset · Atlas · Viac.</p>
         <p class="muted mala en mt-12">iPhone: tabs Overview · Evaluate · Dataset · Atlas · More.</p>
+        <p class="muted mala de mt-12">iPhone: Tabs Overview · Evaluate · Dataset · Atlas · More.</p>
       </div>
     </section>
 
     <section id="faq">
       <h2 class="sk">Časté otázky</h2>
       <h2 class="en">FAQ</h2>
+      <h2 class="de">Häufige Fragen</h2>
       <div class="karta">
         <div class="sk">
           <details>
@@ -177,62 +184,111 @@
             <p>No. Research and decision-support tool. Not a medical device. The final assessment always belongs to the pathologist or forensic physician.</p>
           </details>
         </div>
+        <div class="de" lang="de">
+          <details>
+            <summary>Wie bekomme ich Bilder vom Scanner oder Mikroskop in die App?</summary>
+            <p>Die App liest fertige JPEG-, PNG-, TIFF- und HEIC-Dateien, Treiber sind nicht nötig. Exportieren Sie die Bilder aus der Kamera- oder Scannersoftware und übertragen Sie sie über die App Dateien (USB-C-Stick, SMB-Netzlaufwerk, iCloud Drive) oder per AirDrop; auf dem Mac ziehen Sie sie direkt auf das Organ im Bereich <em>Dataset</em>. Das genaue Vorgehen finden Sie unter <em>Methodology → Capture and hardware</em>.</p>
+          </details>
+          <details>
+            <summary>Wie viele Bilder brauche ich, um ein Modell zu trainieren?</summary>
+            <p>Das technische Minimum sind 2 Klassen mit je 5 Bildern; ein sinnvoller Anfang sind 30+ Bilder pro Klasse aus mehreren Fällen, bei einer einzigen Vergrößerung. Das Training zeigt die Bereitschaft jeder Klasse mit einer Ampel an; die Regeln finden Sie unter <em>Methodology → Training a model</em>.</p>
+          </details>
+          <details>
+            <summary>Was ist eine .le3AI-Datei und was eine .le3set-Datei?</summary>
+            <p><b>.le3AI</b> ist ein übertragbares Paket eines trainierten Modells: das Core-ML-Modell + Kennzahlen (einschließlich Konfusionsmatrix) + ein Audit-Trail (Autor, Datum, Klassen). Bilder der Präparate sind nie darin enthalten. <b>.le3set</b> ist ein geteilter Datensatz von Objektträgern mit Diagnosen und Beurteilungen. Beide sind verschlüsselt, werden per AirDrop, E-Mail oder über die App Dateien geteilt und per Doppelklick oder Tippen importiert; vor dem Export eines Datensatzes sehen Sie, was geteilt wird.</p>
+          </details>
+          <details>
+            <summary>Das Modell zeigt bei einem neuen Präparat eine niedrige Konfidenz: Was tun?</summary>
+            <p>Die häufigsten Ursachen: eine andere Vergrößerung als im Training, zu wenige und zu wenig unterschiedliche Trainingsbilder oder ein Befund, den das Modell nicht kennt. Ergänzen Sie Bilder dieser Klasse (idealerweise aus mehreren Fällen), bleiben Sie bei einer Vergrößerung und beachten Sie die Konfusionsmatrix im Modelldetail; sie zeigt, welche Klassen das Modell verwechselt. Das Ergebnis ist immer ein Vorschlag mit einer Konfidenz in Prozent, nie ein Urteil.</p>
+          </details>
+          <details>
+            <summary>Wie messe ich Desmin an einem Bildpaar (DAB + HE)?</summary>
+            <p>Im Bereich <em>Desmin IHC</em>. Laden Sie in das Feld DAB einen Scan oder eine Mikrofotografie des DAB-gefärbten Schnitts und in das Feld H&amp;E ein Foto desselben Blocks in HE-Färbung, bei gleicher Vergrößerung. Index 2 wird sofort neu berechnet; die App prüft die Qualität beider Bilder und ob das Paar vergleichbar ist. Die Werte schreiben Sie per Schaltfläche in die gewählte Entnahmestelle; automatisch wird nichts hinzugefügt. Aus Quantification gelangt das Bild über <em>Open in desmin → DAB / H&amp;E</em> dorthin.</p>
+          </details>
+          <details>
+            <summary>Wie sichere ich meine Daten und stelle sie wieder her?</summary>
+            <p><em>Settings → Backup</em> (auf dem Mac ⌘, → Backup; auf dem iPad die Zeile Settings; auf dem iPhone More → Settings). <em>Back up archive…</em> schreibt eine vollständige Sicherung in den gewählten Ordner (externe Festplatte, USB-C, Netzwerkspeicher): Register, Bilder, Modelle, Messprotokoll und Chargen. <em>Restore from backup…</em> lädt sie zurück.</p>
+          </details>
+          <details>
+            <summary>Wo finde ich den Bereich Hardware und die Werkzeuge?</summary>
+            <p>Hardware ist der zweite Tab des Bereichs <em>Methodology</em> (Training a model · Capture and hardware). Die Werkzeuge liegen in der Gruppe <em>Research</em>: Quantification, Desmin IHC und Measurement log, jeweils als eigener Bereich.</p>
+          </details>
+          <details>
+            <summary>Ist die App ein Medizinprodukt?</summary>
+            <p>Nein. Forschungs- und Unterstützungswerkzeug. Kein Medizinprodukt. Die endgültige Beurteilung liegt immer beim Pathologen oder Rechtsmediziner.</p>
+          </details>
+        </div>
       </div>
     </section>
 
     <section id="spolupraca">
       <h2 class="sk">Spolupráca a validácia</h2>
       <h2 class="en">Collaboration and validation</h2>
+      <h2 class="de">Zusammenarbeit und Validierung</h2>
       <div class="karta">
         <p class="sk">Aby modely a kvantifikačné metódy niečo znamenali, treba ich overiť na cudzom materiáli: na snímkach z iného skenera, z iného laboratória a s iným hodnotiteľom. Žiadne poplatky, žiadny zber dát. Ponúkame aplikáciu zadarmo na prácu, hotový návrh validačnej štúdie a spoluprácu.</p>
-        <p class="en">For the models and quantification methods to mean anything, they need verification on someone else's material: a different scanner, a different laboratory, different hands. No fees, no data collection. We offer the app free for your work, a ready validation-study proposal and collaboration.</p>
+        <p class="en">For the models and quantification methods to mean anything, they need verification on someone else's material: images from a different scanner, a different laboratory and a different assessor. No fees, no data collection. We offer the app free for your work, a ready validation-study proposal and collaboration.</p>
+        <p class="de">Damit Modelle und Quantifizierungsmethoden etwas aussagen, müssen sie an fremdem Material überprüft werden: an Bildern eines anderen Scanners, aus einem anderen Labor und mit einem anderen Beurteiler. Keine Gebühren, keine Datenerhebung. Wir bieten die App kostenlos für Ihre Arbeit, einen fertigen Entwurf einer Validierungsstudie und Zusammenarbeit.</p>
         <h3 class="sk">Návrh multicentrickej validácie kvantifikácie dezmínu</h3>
         <h3 class="en">Proposal: multi-centre validation of desmin quantification</h3>
+        <h3 class="de">Entwurf: multizentrische Validierung der Desmin-Quantifizierung</h3>
         <p class="sk">Rovnaký postup platí aj pre iné farbenia. Otázka: dáva littlEye AI na rôznych pracoviskách zhodné a reprodukovateľné čísla, a pridáva Index 2 niečo k holému CPA?</p>
         <p class="en">The same procedure applies to other stains. The question: does littlEye AI give consistent, reproducible figures across institutions, and does Index 2 add anything to a bare CPA?</p>
+        <p class="de">Dasselbe Vorgehen gilt auch für andere Färbungen. Die Frage: Liefert littlEye AI an verschiedenen Einrichtungen übereinstimmende und reproduzierbare Werte, und bringt Index 2 einen Mehrwert gegenüber dem reinen CPA?</p>
         <ul class="mt-10">
           <li class="sk">Sériové rezy z ≥ 3 miest srdca: dezmín (DAB) a susedný HE; sken celého výrezku alebo mikrofotografie pri rovnakom zväčšení.</li>
           <li class="en">Serial sections from ≥ 3 cardiac sites: desmin (DAB) and the adjacent H&amp;E; a whole-section scan or microphotographs at the same magnification.</li>
+          <li class="de">Serienschnitte von ≥ 3 Stellen des Herzens: Desmin (DAB) und der benachbarte HE-Schnitt; ein Scan des ganzen Schnitts oder Mikrofotografien bei gleicher Vergrößerung.</li>
           <li class="sk">Spoločný uzamknutý protokol (vektory farbív, prah Otsu alebo dohodnutý ručný, mierka); rovnaké nastavenie overí kontrolný súčet.</li>
           <li class="en">A common locked protocol (stain vectors, Otsu or an agreed manual threshold, scale); identical settings verified by the settings checksum.</li>
+          <li class="de">Ein gemeinsames gesperrtes Protokoll (Färbevektoren, Otsu oder ein vereinbarter manueller Schwellenwert, Maßstab); identische Einstellungen werden durch die Prüfsumme der Einstellungen bestätigt.</li>
           <li class="sk">Kontrolné sklíčko v každej šarži farbenia; zaslepené meranie dvoma hodnotiteľmi, ≥ 20 % prípadov dvakrát → ICC a Bland–Altman.</li>
           <li class="en">A control slide in every staining batch; blinded measurement by two raters, ≥ 20 % of cases twice → ICC and Bland–Altman.</li>
+          <li class="de">Ein Kontrollobjektträger in jeder Färbecharge; verblindete Messung durch zwei Untersucher, ≥ 20 % der Fälle zweimal → ICC und Bland-Altman.</li>
           <li class="sk">Meranie po poliach a overenie prahu bodovým sčítaním; koordinátorovi ide len CSV z denníka. Snímky sa neposielajú.</li>
           <li class="en">Measurement across fields and threshold verification by point counting; only the log CSV goes to the coordinator. Images are not sent.</li>
+          <li class="de">Messung über Felder und Prüfung des Schwellenwerts durch Punktzählung; an den Koordinator geht nur die CSV-Datei aus dem Messprotokoll. Bilder werden nicht versendet.</li>
           <li class="sk">Výstupy: medzipracoviskový ICC pre CPA a Index 2, zhoda s bodovým sčítaním, ROC Indexu 2 vs. CPA. <b>Spoluautorstvo pre každé zapojené pracovisko.</b></li>
           <li class="en">Outputs: inter-institution ICC for CPA and Index 2, agreement with point counting, ROC of Index 2 vs CPA. <b>Co-authorship for every participating institution.</b></li>
+          <li class="de">Ergebnisse: ICC zwischen den Einrichtungen für CPA und Index 2, Übereinstimmung mit der Punktzählung, ROC von Index 2 gegenüber CPA. <b>Koautorschaft für jede beteiligte Einrichtung.</b></li>
         </ul>
         <p class="sk mt-12">Hľadáme aj HE a IHC preparáty s jasnou licenciou na zdieľanie a pracoviská s iným skenerom. Ponúkame spoluautorstvo, poďakovanie v aplikácii a modely zadarmo, bez poplatkov a bez zmluvy o dátach. Celý návrh je v aplikácii (<em>Info → Spolupráca a validácia</em>) a dá sa skopírovať ako text.</p>
         <p class="en mt-12">We are also looking for H&amp;E and IHC slides with a clear licence to share, and for departments with a different scanner. We offer co-authorship, credit in the app and models free of charge, no fees and no data agreement. The full proposal is in the app (<em>About → Collaboration and validation</em>) and can be copied as text.</p>
-        <p class="mt-12"><a class="btn btn-akcent sk" href="mailto:admin@forensika.eu?subject=littlEye%20AI%20-%20valida%C4%8Dn%C3%A1%20%C5%A1t%C3%BAdia">Napísať: admin@forensika.eu</a><a class="btn btn-akcent en" href="mailto:admin@forensika.eu?subject=littlEye%20AI%20-%20validation%20study">Write: admin@forensika.eu</a></p>
+        <p class="de mt-12">Wir suchen außerdem HE- und IHC-Präparate mit einer klaren Lizenz zur Weitergabe sowie Einrichtungen mit einem anderen Scanner. Wir bieten Koautorschaft, eine Nennung in der App und kostenlose Modelle, ohne Gebühren und ohne Datenvereinbarung. Der vollständige Entwurf ist in der App (<em>About → Collaboration and validation</em>) und lässt sich als Text kopieren.</p>
+        <p class="mt-12"><a class="btn btn-akcent sk" href="mailto:admin@forensika.eu?subject=littlEye%20AI%20-%20valida%C4%8Dn%C3%A1%20%C5%A1t%C3%BAdia">Napísať: admin@forensika.eu</a><a class="btn btn-akcent en" href="mailto:admin@forensika.eu?subject=littlEye%20AI%20-%20validation%20study">Write: admin@forensika.eu</a><a class="btn btn-akcent de" href="mailto:admin@forensika.eu?subject=littlEye%20AI%20-%20validation%20study">Schreiben: admin@forensika.eu</a></p>
       </div>
     </section>
 
     <section id="kontakt">
       <h2 class="sk">Kontakt</h2>
       <h2 class="en">Contact</h2>
+      <h2 class="de">Kontakt</h2>
       <div class="karta">
         <p class="sk">Otázky, hlásenia chýb aj návrhy na vylepšenie posielajte na:</p>
         <p class="en">Questions, bug reports and suggestions are welcome at:</p>
-        <p class="mt-10"><a class="btn btn-akcent sk" href="mailto:admin@forensika.eu?subject=littlEye%20AI%20-%20podpora">admin@forensika.eu</a><a class="btn btn-akcent en" href="mailto:admin@forensika.eu?subject=littlEye%20AI%20-%20support">admin@forensika.eu</a></p>
+        <p class="de">Fragen, Fehlermeldungen und Verbesserungsvorschläge senden Sie bitte an:</p>
+        <p class="mt-10"><a class="btn btn-akcent sk" href="mailto:admin@forensika.eu?subject=littlEye%20AI%20-%20podpora">admin@forensika.eu</a><a class="btn btn-akcent en" href="mailto:admin@forensika.eu?subject=littlEye%20AI%20-%20support">admin@forensika.eu</a><a class="btn btn-akcent de" href="mailto:admin@forensika.eu?subject=littlEye%20AI%20-%20support">admin@forensika.eu</a></p>
         <p class="muted mala sk mt-10">MUDr. Ján Šikuta, PhD., súdny lekár. Do správy prosím uveďte zariadenie, verziu systému a verziu aplikácie (sekcia Info).</p>
         <p class="muted mala en mt-10">Ján Šikuta, MD, PhD, forensic physician. Please include your device, OS version and app version (About section) in your message.</p>
+        <p class="muted mala de mt-10">MUDr. Ján Šikuta, PhD., Rechtsmediziner. Bitte nennen Sie in Ihrer Nachricht Gerät, Systemversion und App-Version (Bereich About).</p>
       </div>
     </section>
 
     <section id="navody">
       <h2 class="sk">Návody</h2>
       <h2 class="en">Guides</h2>
+      <h2 class="de">Anleitungen</h2>
       <div class="karta">
         <ul class="docs">
-          <li><a href="navod/"><svg class="ikona" aria-hidden="true"><use href="#i-html"/></svg><span class="sk">Návod na webe: kapitoly s kotvami (HTML, SK/EN)</span><span class="en">Guide on the web: chapters with anchors (HTML, SK/EN)</span></a></li>
-          <li><a href="littlEye_AI_manual_SK.pdf"><svg class="ikona" aria-hidden="true"><use href="#i-pdf"/></svg><span class="sk">Manuál pre lekárov a študentov <span class="popis">(PDF, slovensky, aktuálne vydanie)</span></span><span class="en">Manual in Slovak <span class="popis">(PDF, current edition)</span></span></a></li>
-          <li><a href="littlEye_AI_manual_EN.pdf"><svg class="ikona" aria-hidden="true"><use href="#i-pdf"/></svg><span class="sk">Manual for physicians and students <span class="popis">(PDF, anglicky, aktuálne vydanie)</span></span><span class="en">Manual for physicians and students <span class="popis">(PDF, English, current edition)</span></span></a></li>
-          <li><a href="littlEye_AI_manual_DE.pdf"><svg class="ikona" aria-hidden="true"><use href="#i-pdf"/></svg><span lang="de">Handbuch für Ärzte und Studierende</span> <span class="popis"><span class="sk">(PDF, nemecky, aktuálne vydanie)</span><span class="en">(PDF, German, current edition)</span></span></a></li>
+          <li><a href="navod/"><svg class="ikona" aria-hidden="true"><use href="#i-html"/></svg><span class="sk">Návod na webe: kapitoly s kotvami (HTML, SK/EN)</span><span class="en">Guide on the web: chapters with anchors (HTML, SK/EN)</span><span class="de">Anleitung im Web: Kapitel mit Ankern (HTML, SK/EN/DE)</span></a></li>
+          <li><a href="littlEye_AI_manual_SK.pdf"><svg class="ikona" aria-hidden="true"><use href="#i-pdf"/></svg><span class="sk">Manuál pre lekárov a študentov <span class="popis">(PDF, slovensky, aktuálne vydanie)</span></span><span class="en">Manual in Slovak <span class="popis">(PDF, current edition)</span></span><span class="de">Handbuch auf Slowakisch <span class="popis">(PDF, aktuelle Ausgabe)</span></span></a></li>
+          <li><a href="littlEye_AI_manual_EN.pdf"><svg class="ikona" aria-hidden="true"><use href="#i-pdf"/></svg><span class="sk">Manual for physicians and students <span class="popis">(PDF, anglicky, aktuálne vydanie)</span></span><span class="en">Manual for physicians and students <span class="popis">(PDF, English, current edition)</span></span><span class="de">Manual for physicians and students <span class="popis">(PDF, Englisch, aktuelle Ausgabe)</span></span></a></li>
+          <li><a href="littlEye_AI_manual_DE.pdf"><svg class="ikona" aria-hidden="true"><use href="#i-pdf"/></svg><span lang="de">Handbuch für Ärzte und Studierende</span> <span class="popis"><span class="sk">(PDF, nemecky, aktuálne vydanie)</span><span class="en">(PDF, German, current edition)</span><span class="de">(PDF, Deutsch, aktuelle Ausgabe)</span></span></a></li>
           <li class="sk"><a href="littlEye_AI_ako_sa_uci.pdf"><svg class="ikona" aria-hidden="true"><use href="#i-pdf"/></svg>Ako sa littlEye AI učí: dotrénovanie krok za krokom <span class="popis">(PDF, verzia 2.2.3)</span></a></li>
           <li class="en"><a href="littlEye_AI_how_it_learns_EN.pdf"><svg class="ikona" aria-hidden="true"><use href="#i-pdf"/></svg>How littlEye AI learns: retraining step by step <span class="popis">(PDF, version 2.2.3)</span></a></li>
+          <li class="de"><a href="littlEye_AI_how_it_learns_EN.pdf"><svg class="ikona" aria-hidden="true"><use href="#i-pdf"/></svg>Wie littlEye AI lernt: Nachtraining Schritt für Schritt <span class="popis">(PDF, Version 2.2.3, Englisch)</span></a></li>
         </ul>
-        <p class="muted mala mt-10"><a href="index.html#navody"><span class="sk">Všetky návody vrátane archívu ›</span><span class="en">All guides including the archive ›</span></a></p>
+        <p class="muted mala mt-10"><a href="index.html#navody"><span class="sk">Všetky návody vrátane archívu ›</span><span class="en">All guides including the archive ›</span><span class="de">Alle Anleitungen einschließlich Archiv ›</span></a></p>
       </div>
     </section>
 
@@ -240,6 +296,7 @@
       <svg class="ikona" aria-hidden="true"><use href="#i-info"/></svg>
       <span class="sk">Výskumný a podporný nástroj. Nie je zdravotnícka pomôcka. Finálne posúdenie vždy patrí patológovi či súdnemu lekárovi.</span>
       <span class="en">Research and decision-support tool. Not a medical device. The final assessment always belongs to the pathologist or forensic physician.</span>
+      <span class="de">Forschungs- und Unterstützungswerkzeug. Kein Medizinprodukt. Die endgültige Beurteilung liegt immer beim Pathologen oder Rechtsmediziner.</span>
     </div>
 
   </div>
@@ -248,17 +305,18 @@
 <footer>
   <div class="wrap">
     <div class="brand">Forens<span class="g">ika</span></div>
-    <div class="slogan"><span class="sk">Objasňujeme · Spájame · Posúvame</span><span class="en">Clarify · Connect · Advance</span></div>
+    <div class="slogan"><span class="sk">Objasňujeme · Spájame · Posúvame</span><span class="en">Clarify · Connect · Advance</span><span class="de">Aufklären · Verbinden · Voranbringen</span></div>
     <p class="povod sk">Kód a vývoj: MUDr. Ján Šikuta, PhD., súdny lekár. Kolegovia z viacerých pracovísk prisľúbili pomoc, oficiálna spolupráca inštitúcií zatiaľ nie je. Dáta a kalibrácia zatiaľ z jedného pracoviska, preto hľadáme validáciu inde.</p>
     <p class="povod en">Code and development: Ján Šikuta, MD, PhD, forensic physician. Colleagues from several departments have promised help; there is no formal institutional partnership so far. Data and calibration so far from a single department, which is why we are looking for validation elsewhere.</p>
+    <p class="povod de">Code und Entwicklung: MUDr. Ján Šikuta, PhD., Rechtsmediziner. Kollegen aus mehreren Einrichtungen haben Hilfe zugesagt; eine formelle Zusammenarbeit von Institutionen besteht bisher nicht. Daten und Kalibrierung stammen bisher aus einer einzigen Einrichtung, deshalb suchen wir eine Validierung an anderen Orten.</p>
     <nav aria-label="Päta">
       <a href="https://forensika.eu/">forensika.eu</a>
-      <a href="index.html"><span class="sk">Domov</span><span class="en">Home</span></a>
-      <a href="navod/"><span class="sk">Návod</span><span class="en">Guide</span></a>
-      <a href="privacy.html"><span class="sk">Ochrana súkromia</span><span class="en">Privacy</span></a>
-      <a href="verzie.html"><span class="sk">Verzie</span><span class="en">Versions</span></a>
+      <a href="index.html"><span class="sk">Domov</span><span class="en">Home</span><span class="de">Startseite</span></a>
+      <a href="navod/"><span class="sk">Návod</span><span class="en">Guide</span><span class="de">Anleitung</span></a>
+      <a href="privacy.html"><span class="sk">Ochrana súkromia</span><span class="en">Privacy</span><span class="de">Datenschutz</span></a>
+      <a href="verzie.html"><span class="sk">Verzie</span><span class="en">Versions</span><span class="de">Versionen</span></a>
     </nav>
-    <div class="copy"><span data-fz>©</span> 2026 <span class="sk">MUDr. Ján Šikuta, PhD. · <a href="https://orcid.org/0000-0002-4690-0317" rel="me noopener" target="_blank">ORCID</a></span><span class="en">Ján Šikuta, MD, PhD · <a href="https://orcid.org/0000-0002-4690-0317" rel="me noopener" target="_blank">ORCID</a></span> · <a href="mailto:admin@forensika.eu">admin@forensika.eu</a></div>
+    <div class="copy"><span data-fz>©</span> 2026 <span class="sk">MUDr. Ján Šikuta, PhD. · <a href="https://orcid.org/0000-0002-4690-0317" rel="me noopener" target="_blank">ORCID</a></span><span class="en">Ján Šikuta, MD, PhD · <a href="https://orcid.org/0000-0002-4690-0317" rel="me noopener" target="_blank">ORCID</a></span><span class="de">MUDr. Ján Šikuta, PhD. · <a href="https://orcid.org/0000-0002-4690-0317" rel="me noopener" target="_blank">ORCID</a></span> · <a href="mailto:admin@forensika.eu">admin@forensika.eu</a></div>
   </div>
 </footer>
 
